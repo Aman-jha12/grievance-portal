@@ -1,9 +1,10 @@
 "use client"
 
 import { useSetRecoilState } from "recoil"
-import { userAtom } from "@/state/atoms"
+import { sessionUserAtom } from "@/state/atoms"
 import { useRouter } from "next/navigation"
 import { motion } from "framer-motion"
+const userAtom = sessionUserAtom
 
 export default function LoginPage() {
   const setUser = useSetRecoilState(userAtom)
